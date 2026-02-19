@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Result{% endblock %}
+
+{% block content %}
+    <h1>Exam Result</h1>
+
+    {% if marks >= 50 %}
+        <h2>Pass ✅</h2>
+    {% else %}
+        <h2>Fail ❌</h2>
+    {% endif %}
+
+{% endblock %}

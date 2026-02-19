@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Students{% endblock %}
+
+{% block content %}
+    <h1>Student List</h1>
+
+    <ul>
+        {% for student in students %}
+            <li>Hello {{ student }}!</li>
+        {% endfor %}
+    </ul>
+
+{% endblock %}
